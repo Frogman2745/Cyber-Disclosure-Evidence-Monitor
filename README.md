@@ -1,5 +1,7 @@
 # Cyber Disclosure Evidence Monitor
 
+[![CI](https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Problem.** SEC rules now require public companies to describe their cybersecurity risk management and governance in Form 10-K Item 1C, and summaries of those disclosures easily drift from what the filing actually says. This tool ties every paraphrased observation to an exact passage in the hashed source filing and keeps a review log that shows when a decision is stale or has been edited.
 
 ![Generated comparison page](docs/comparison.png)
